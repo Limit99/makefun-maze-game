@@ -1,8 +1,10 @@
 # The Inkbound Atlas — Maze of the Nine Compasses
 
-![make.fun](https://make.fun/badge/best-maze-game-20261212-1200.svg)
-![rank](https://make.fun/badge/best-maze-game-20261212-1200/Limit99/makefun-maze-game/rank.svg)
-![reward](https://make.fun/badge/best-maze-game-20261212-1200/Limit99/makefun-maze-game/reward.svg)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/Limit99/makefun-maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/Limit99/makefun-maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
+Built for the [Make the best maze game](https://make.fun/bounty/best-maze-game-20261212-1200) bounty on [make.fun](https://make.fun).
 
 You are a young cartographer trapped inside a living atlas. Each of its five
 chapters is a maze drawn in ink on parchment — and the cartographer's map in
